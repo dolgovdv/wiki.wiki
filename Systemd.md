@@ -16,3 +16,6 @@ vim /etc/systemd/system/nodejs-metadata.service
 `WantedBy=multi-user.target`
 
 `systemctl status nodejs-metadata`
+
+//restart daemon
+systemctl daemon-reload
