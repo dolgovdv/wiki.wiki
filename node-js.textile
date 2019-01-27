@@ -11,4 +11,4 @@ microTast - выполняется после всех синхронных оп
 
 *При обращении к файлу не нужно делать проверку на существование файла.* Сразу можно писать var file = new fs.ReadStream(pathFile);
 
-*Проверка длины файла* - if (+req.headers['content-length'] > 1024 ? :
+*Проверка длины файла* - if (+req.headers['content-length'] > 1024) {}
